@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "963690306936",
+    "project_id": "protfolio-42580",
+    "storage_bucket": "protfolio-42580.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:963690306936:android:cd68a2f85615db9d48bc8d",
+        "android_client_info": {
+          "package_name": "com.example.chirag_protfolio"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACvKLLhhzjyD51Kh-or1qgnjJGbANyD7o"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

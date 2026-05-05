@@ -1,0 +1,8 @@
+{
+  "projects": {
+    "default": "protfolio-42580",
+    "staging": "protfolio-42580"
+  },
+  "targets": {},
+  "etags": {}
+}
